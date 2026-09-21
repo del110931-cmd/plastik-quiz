@@ -3,7 +3,7 @@ import { downloadCollectorCard } from './card-export.js';
 
 const CARD_ART = {
   '朴珍珠': { image: 'art/01-piao-zhenzhu.webp', serial: 'PG-001 / 006' },
-  '劉憲永': { image: 'art/02-liu-xianyong.webp', serial: 'PG-002 / 006' },
+  '劉憲永': { image: 'art/02-liu-xianyong.webp?v=20260921-pose2', serial: 'PG-002 / 006' },
   '劉明朗': { image: 'art/03-liu-minglang.webp', serial: 'PG-003 / 006' },
   '鄭宰賀': { image: 'art/04-zheng-zaihe.webp', serial: 'PG-004 / 006' },
   '鄭卓英': { image: 'art/05-zheng-zhuoying.webp', serial: 'PG-005 / 006' },

@@ -1,0 +1,28 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "generatedAt": "2026-09-21",
+  "revision": 2,
+  "character": "劉憲永",
+  "serial": "PG-002 / 006",
+  "requestedAspectRatio": "7:10",
+  "prompt": "Use case: identity-preserve.\nAsset type: final illustrated collectible card for 塑料溫室, portrait 7:10 ratio, approx 1050x1500.\nPrimary request: Redraw Liu Xianyong with a convincingly natural, attractive pose while retaining this exact character identity and the established collectible-card graphic design.\nInput image 1: current collectible card — reference for exact face identity, painterly style, typography, border, palette and series layout. Its awkward cuff-adjustment pose and bent neck MUST be replaced entirely.\nInput image 2: original character poster — additional identity reference only, preserve this same adult man's facial features, slicked-back black hair with a loose strand, narrow dark eyes, defined jaw, and quiet aloof expression. Do not copy the old promotional poster typography or sofa pose.\nNew composition: One single adult man, standing naturally in a rain-lit greenhouse corridor, shown from head to mid-thigh. His torso and pelvis are aligned and turned a subtle three-quarter angle toward the camera, shoulders relaxed and realistically proportioned, neck upright and head only subtly turned. His right hand is casually resting inside his trouser pocket with thumb outside, his other arm falls freely by his side, with relaxed separated fingers near his thigh. Both arms originate clearly from the shoulders with correct elbow and wrist anatomy; no crossed arms, no cuff adjustment, no lifted floating hand, no twisted neck or leaning torso. A calm, effortless fashion-portrait stance. Keep his head and hands entirely inside the card.\nAppearance: Same person as both references, same sleek black tailored suit, black softly lustrous satin shirt open at collar, black trousers; realistic elegant proportions and natural fabric drape, mature attractive but unchanged facial identity. Subtle attentive gaze just toward the viewer.\nStyle: match image 1's exquisite Korean character illustration with fine colored-pencil texture, delicate watercolor light, softly painted realistic features, controlled charcoal blacks, pearl whites and glacial blue-grey. Clearly illustrated, not a photograph or 3D. Beautiful diffuse side daylight through rain-streaked greenhouse glass, unobtrusive blurred greenery, subtle shadows.\nGraphic layout: faithfully preserve image 1's complete card system. Slim silver-blue geometric corner border with tiny diamond ornaments, ample clear negative space at upper-left for headline, vertical character name down left edge, full unobscured face on upper-right. Never put text across face.\nText EXACT, in Traditional Chinese:\ntop-left large elegant serif \"塑料溫室\"\nbelow title small letterspaced serif \"PLASTIC GREENHOUSE\"\nleft vertical name three clear characters \"劉憲永\"\nbottom-left \"BGLARP\"\nbottom-right \"PG-002 / 006\"\nSpell 憲 correctly. No extra copy, no Korean typography, no signatures or watermarks.\nPreserve the sophisticated calm card identity and proportions. Deliver one full flat card image only, edge-to-edge artwork, no mockup, no collage.",
+  "inputImages": [
+    {
+      "role": "previous collectible card identity and design reference",
+      "previousSha256": "1b0994b15fae5a6d6fd4dd55be64874d91260c6c062fa92fbecaee8df4f31ea8",
+      "removedAfterReplacement": true
+    },
+    {
+      "role": "original source poster identity reference",
+      "path": "../../plastic-greenhouse-portraits-20260920/references/02-劉憲永-使用者原圖.jpg"
+    }
+  ],
+  "originalToolOutputPath": "C:/Users/user/.codex/generated_images/01a0bcf0-4e0c-79b2-bd22-0696fb937921/exec-7fd9c8d2-9cb1-4ec8-b916-5fdefd8072fb.png",
+  "savedFile": "../art/02-liu-xianyong.webp",
+  "qa": "One hand in pocket and the other arm naturally at side; recognizable face, swept-back hair and black suit/satin shirt preserved. All title, name, footer and serial visually checked.",
+  "actualDimensions": {
+    "width": 1051,
+    "height": 1497
+  },
+  "sourceCollectionFile": "plastic-greenhouse-collector-cards-final-20260921/cards/02-liu-xianyong-front.png"
+}

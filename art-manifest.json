@@ -1,7 +1,7 @@
 {
   "version": 1,
   "createdAt": "2026-09-21",
-  "originalsUnchanged": true,
+  "originalsUnchanged": false,
   "assets": [
     {
       "id": "00-common-back",
@@ -45,20 +45,24 @@
       "id": "02-liu-xianyong",
       "kind": "collector-card",
       "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/02-liu-xianyong-front.png",
-      "sourceSha256": "1b0994b15fae5a6d6fd4dd55be64874d91260c6c062fa92fbecaee8df4f31ea8",
-      "sourceBytes": 2464636,
-      "width": 1049,
-      "height": 1499,
+      "sourceSha256": "c592ad79d69b793fe5ee026e0aa01e8a55e8015f80809ab05635f31cc674f31f",
+      "sourceBytes": 2423945,
+      "width": 1051,
+      "height": 1497,
       "webpPath": "art/02-liu-xianyong.webp",
-      "webpBytes": 337306,
-      "webpSha256": "7fedda286b8f9e740a8669586e4586e0545f9936114f841cb74e2e4470514f53",
+      "webpBytes": 303394,
+      "webpSha256": "e13e62509d6b187f4907fd466a8ac30ae2bbeab3073d7f446eefec5d32829b8b",
       "conversion": {
         "format": "webp",
         "quality": 92,
         "effort": 6,
         "crop": false,
         "resize": false
-      }
+      },
+      "revision": 2,
+      "updatedAt": "2026-09-21",
+      "promptPath": "prompts/02-liu-xianyong.json",
+      "generationMethod": "built-in image_gen"
     },
     {
       "id": "03-liu-minglang",
@@ -150,5 +154,6 @@
       "webpSha256": "b1114b6e286b8a882603b2109ccc44b46e96fa24c827b2c5d628e78fe2667c0b"
     }
   ],
-  "sourceCollection": "plastic-greenhouse-collector-cards-final-20260921"
+  "sourceCollection": "plastic-greenhouse-collector-cards-final-20260921",
+  "updateNote": "依使用者要求重畫劉憲永自然站姿，替換原卡；其他五張與共用卡背未變。"
 }
