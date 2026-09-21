@@ -1,0 +1,13 @@
+{
+  "name": "plastik-quiz",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node qa/data-regression.mjs",
+    "test:e2e": "node qa/e2e.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

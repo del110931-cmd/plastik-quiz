@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "createdAt": "2026-09-21",
+  "originalsUnchanged": true,
+  "assets": [
+    {
+      "id": "00-common-back",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/00-common-back.png",
+      "sourceSha256": "0b89708adb70927859fd132683978b65e834d5533f619d68ab32df4719cfacd2",
+      "sourceBytes": 2871488,
+      "width": 1049,
+      "height": 1500,
+      "webpPath": "art/00-common-back.webp",
+      "webpBytes": 506468,
+      "webpSha256": "5ce9937185b05b32ef5283ebb5d1fce3be9eac9f5f0d600b5d35b2458616c44d",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "01-piao-zhenzhu",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/01-piao-zhenzhu-front.png",
+      "sourceSha256": "0a602f54c789cd97c61656b46b428c1bd9a6c9f5d401ee2b5374878d38bc6b86",
+      "sourceBytes": 2694961,
+      "width": 1049,
+      "height": 1499,
+      "webpPath": "art/01-piao-zhenzhu.webp",
+      "webpBytes": 404622,
+      "webpSha256": "d127d4d622953903a51ab94bbe72a765d6f9fa330574348c4467b76bdb670d74",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "02-liu-xianyong",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/02-liu-xianyong-front.png",
+      "sourceSha256": "1b0994b15fae5a6d6fd4dd55be64874d91260c6c062fa92fbecaee8df4f31ea8",
+      "sourceBytes": 2464636,
+      "width": 1049,
+      "height": 1499,
+      "webpPath": "art/02-liu-xianyong.webp",
+      "webpBytes": 337306,
+      "webpSha256": "7fedda286b8f9e740a8669586e4586e0545f9936114f841cb74e2e4470514f53",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "03-liu-minglang",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/03-liu-minglang-front.png",
+      "sourceSha256": "e6301aa2dc8e982dfb2c271225796a8a4097145874d26cb8024ad93c95cbf6e0",
+      "sourceBytes": 2639284,
+      "width": 1049,
+      "height": 1499,
+      "webpPath": "art/03-liu-minglang.webp",
+      "webpBytes": 384502,
+      "webpSha256": "20feb80c77b6f12698742d2b4b7b9d926d9cd82f66094a3037308d5ee82d3239",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "04-zheng-zaihe",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/04-zheng-zaihe-front.png",
+      "sourceSha256": "da7d36bf7c9bf7959af2bdca122a22895330968cc0a3f20ec7fd32466aa21cec",
+      "sourceBytes": 2754340,
+      "width": 1049,
+      "height": 1499,
+      "webpPath": "art/04-zheng-zaihe.webp",
+      "webpBytes": 423562,
+      "webpSha256": "8f1de2d6a91745daa9075605fee9e7f99a25e94467791d5f5252d2fa8b64f8ae",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "05-zheng-zhuoying",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/05-zheng-zhuoying-front.png",
+      "sourceSha256": "258ce03c09ea4dd2e1b868975aeb5133495dd44f631b10899d41d26444a0a80f",
+      "sourceBytes": 2608813,
+      "width": 1049,
+      "height": 1499,
+      "webpPath": "art/05-zheng-zhuoying.webp",
+      "webpBytes": 370938,
+      "webpSha256": "b84a53bd915a87e8a6e4ef83c2082567e73c2c210521662bbbda6a56c626df6b",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "06-cui-zhaoxian",
+      "kind": "collector-card",
+      "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/06-cui-zhaoxian-front.png",
+      "sourceSha256": "1a691dd0001dde07bb6d449f58aaff13764d82433656cf82921da40535a9745d",
+      "sourceBytes": 2505491,
+      "width": 1049,
+      "height": 1499,
+      "webpPath": "art/06-cui-zhaoxian.webp",
+      "webpBytes": 334754,
+      "webpSha256": "b2f0a45370869c1a3a326acb9a34b38eee607c640e85d42f4e407c9989bc403a",
+      "conversion": {
+        "format": "webp",
+        "quality": 92,
+        "effort": 6,
+        "crop": false,
+        "resize": false
+      }
+    },
+    {
+      "id": "greenhouse-hero",
+      "kind": "generated-scene",
+      "generationMethod": "built-in image_gen",
+      "promptPath": "prompts/greenhouse-hero.json",
+      "sourcePath": "art/greenhouse-hero-source.png",
+      "sourceSha256": "212f143c0d523d5c33cba967ea8e8fcaccaa8e42d322acd85d728945a06e9677",
+      "width": 1672,
+      "height": 941,
+      "webpPath": "art/greenhouse-hero.webp",
+      "webpBytes": 320506,
+      "webpSha256": "b1114b6e286b8a882603b2109ccc44b46e96fa24c827b2c5d628e78fe2667c0b"
+    }
+  ],
+  "sourceCollection": "plastic-greenhouse-collector-cards-final-20260921"
+}
