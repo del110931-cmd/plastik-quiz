@@ -1,0 +1,814 @@
+{
+  "startedAt": "2026-09-21T06:14:58.421Z",
+  "baseUrl": "http://127.0.0.1:8796/outputs/plastik-quiz-redesign-20260921/",
+  "safety": {
+    "googleAppsScriptIntercepted": true,
+    "realSubmissions": 0
+  },
+  "checks": [
+    {
+      "name": "original question counts and independently recomputed scoring",
+      "pass": true,
+      "milliseconds": 1,
+      "details": [
+        {
+          "target": "劉憲永",
+          "count": 8,
+          "route": "male",
+          "answers": [
+            0,
+            1,
+            3,
+            2,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "target": "劉明朗",
+          "count": 8,
+          "route": "male",
+          "answers": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "target": "鄭宰賀",
+          "count": 8,
+          "route": "male",
+          "answers": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "target": "鄭卓英",
+          "count": 9,
+          "route": "female",
+          "answers": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "target": "崔昭賢",
+          "count": 9,
+          "route": "female",
+          "answers": [
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "target": "朴珍珠",
+          "count": 9,
+          "route": "female",
+          "answers": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "desktop home layout, no automatic POST",
+      "pass": true,
+      "milliseconds": 557
+    },
+    {
+      "name": "music play and pause controls",
+      "pass": true,
+      "milliseconds": 166
+    },
+    {
+      "name": "six-card gallery, full-card preview and Escape close",
+      "pass": true,
+      "milliseconds": 130
+    },
+    {
+      "name": "name validation: blank, 25 rejected, 24 accepted",
+      "pass": true,
+      "milliseconds": 1242
+    },
+    {
+      "name": "24 composed emoji names remain intact",
+      "pass": true,
+      "milliseconds": 1514
+    },
+    {
+      "name": "real questionnaire flow produces 劉憲永",
+      "pass": true,
+      "milliseconds": 11682
+    },
+    {
+      "name": "result modal closes with Escape",
+      "pass": true,
+      "milliseconds": 37
+    },
+    {
+      "name": "personalized PNG actual download",
+      "pass": true,
+      "milliseconds": 374,
+      "details": {
+        "filename": "塑料溫室-劉憲永-QA測試小夏-PG-002-006.png",
+        "width": 1050,
+        "height": 1783,
+        "bytes": 3137240
+      }
+    },
+    {
+      "name": "explicit submit: original payload, HTTP and logical failure retry, success locked",
+      "pass": true,
+      "milliseconds": 1493
+    },
+    {
+      "name": "real questionnaire flow produces 劉明朗",
+      "pass": true,
+      "milliseconds": 9996
+    },
+    {
+      "name": "real questionnaire flow produces 鄭宰賀",
+      "pass": true,
+      "milliseconds": 10025
+    },
+    {
+      "name": "real questionnaire flow produces 鄭卓英",
+      "pass": true,
+      "milliseconds": 11440
+    },
+    {
+      "name": "real questionnaire flow produces 崔昭賢",
+      "pass": true,
+      "milliseconds": 10974
+    },
+    {
+      "name": "real questionnaire flow produces 朴珍珠",
+      "pass": true,
+      "milliseconds": 11510
+    },
+    {
+      "name": "female route original payload and optional empty defaults",
+      "pass": true,
+      "milliseconds": 716
+    },
+    {
+      "name": "390px home, questionnaire and result, full card and overflow",
+      "pass": true,
+      "milliseconds": 10496
+    },
+    {
+      "name": "320px home, questionnaire and result, full card and overflow",
+      "pass": true,
+      "milliseconds": 10322
+    },
+    {
+      "name": "no JavaScript exceptions or failed local assets",
+      "pass": true,
+      "milliseconds": 0
+    }
+  ],
+  "results": [
+    {
+      "target": "劉憲永",
+      "route": "male",
+      "questions": 8,
+      "answers": [
+        0,
+        1,
+        3,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        {
+          "name": "劉憲永",
+          "score": 8,
+          "percentage": 67
+        },
+        {
+          "name": "劉明朗",
+          "score": 2,
+          "percentage": 17
+        },
+        {
+          "name": "鄭宰賀",
+          "score": 2,
+          "percentage": 17
+        }
+      ],
+      "actual": [
+        {
+          "name": "劉憲永",
+          "percentage": 67
+        },
+        {
+          "name": "劉明朗",
+          "percentage": 17
+        },
+        {
+          "name": "鄭宰賀",
+          "percentage": 17
+        }
+      ],
+      "art": {
+        "src": "art/02-liu-xianyong.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 390,
+        "displayHeight": 557.296875,
+        "alt": "劉憲永完整角色收藏卡"
+      },
+      "backtrack": true
+    },
+    {
+      "target": "劉明朗",
+      "route": "male",
+      "questions": 8,
+      "answers": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "expected": [
+        {
+          "name": "劉明朗",
+          "score": 8,
+          "percentage": 73
+        },
+        {
+          "name": "鄭宰賀",
+          "score": 2,
+          "percentage": 18
+        },
+        {
+          "name": "劉憲永",
+          "score": 1,
+          "percentage": 9
+        }
+      ],
+      "actual": [
+        {
+          "name": "劉明朗",
+          "percentage": 73
+        },
+        {
+          "name": "鄭宰賀",
+          "percentage": 18
+        },
+        {
+          "name": "劉憲永",
+          "percentage": 9
+        }
+      ],
+      "art": {
+        "src": "art/03-liu-minglang.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 390,
+        "displayHeight": 557.296875,
+        "alt": "劉明朗完整角色收藏卡"
+      },
+      "backtrack": false
+    },
+    {
+      "target": "鄭宰賀",
+      "route": "male",
+      "questions": 8,
+      "answers": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        {
+          "name": "鄭宰賀",
+          "score": 8,
+          "percentage": 73
+        },
+        {
+          "name": "劉明朗",
+          "score": 2,
+          "percentage": 18
+        },
+        {
+          "name": "劉憲永",
+          "score": 1,
+          "percentage": 9
+        }
+      ],
+      "actual": [
+        {
+          "name": "鄭宰賀",
+          "percentage": 73
+        },
+        {
+          "name": "劉明朗",
+          "percentage": 18
+        },
+        {
+          "name": "劉憲永",
+          "percentage": 9
+        }
+      ],
+      "art": {
+        "src": "art/04-zheng-zaihe.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 390,
+        "displayHeight": 557.296875,
+        "alt": "鄭宰賀完整角色收藏卡"
+      },
+      "backtrack": false
+    },
+    {
+      "target": "鄭卓英",
+      "route": "female",
+      "questions": 9,
+      "answers": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        {
+          "name": "鄭卓英",
+          "score": 9,
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "score": 2,
+          "percentage": 18
+        },
+        {
+          "name": "朴珍珠",
+          "score": 0,
+          "percentage": 0
+        }
+      ],
+      "actual": [
+        {
+          "name": "鄭卓英",
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "percentage": 18
+        },
+        {
+          "name": "朴珍珠",
+          "percentage": 0
+        }
+      ],
+      "art": {
+        "src": "art/05-zheng-zhuoying.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 390,
+        "displayHeight": 557.296875,
+        "alt": "鄭卓英完整角色收藏卡"
+      },
+      "backtrack": false
+    },
+    {
+      "target": "崔昭賢",
+      "route": "female",
+      "questions": 9,
+      "answers": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "expected": [
+        {
+          "name": "崔昭賢",
+          "score": 9,
+          "percentage": 69
+        },
+        {
+          "name": "朴珍珠",
+          "score": 3,
+          "percentage": 23
+        },
+        {
+          "name": "鄭卓英",
+          "score": 1,
+          "percentage": 8
+        }
+      ],
+      "actual": [
+        {
+          "name": "崔昭賢",
+          "percentage": 69
+        },
+        {
+          "name": "朴珍珠",
+          "percentage": 23
+        },
+        {
+          "name": "鄭卓英",
+          "percentage": 8
+        }
+      ],
+      "art": {
+        "src": "art/06-cui-zhaoxian.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 390,
+        "displayHeight": 557.296875,
+        "alt": "崔昭賢完整角色收藏卡"
+      },
+      "backtrack": false
+    },
+    {
+      "target": "朴珍珠",
+      "route": "female",
+      "questions": 9,
+      "answers": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        {
+          "name": "朴珍珠",
+          "score": 9,
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "score": 2,
+          "percentage": 18
+        },
+        {
+          "name": "鄭卓英",
+          "score": 0,
+          "percentage": 0
+        }
+      ],
+      "actual": [
+        {
+          "name": "朴珍珠",
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "percentage": 18
+        },
+        {
+          "name": "鄭卓英",
+          "percentage": 0
+        }
+      ],
+      "art": {
+        "src": "art/01-piao-zhenzhu.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 390,
+        "displayHeight": 557.296875,
+        "alt": "朴珍珠完整角色收藏卡"
+      },
+      "backtrack": false
+    },
+    {
+      "target": "鄭卓英",
+      "route": "female",
+      "questions": 9,
+      "answers": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        {
+          "name": "鄭卓英",
+          "score": 9,
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "score": 2,
+          "percentage": 18
+        },
+        {
+          "name": "朴珍珠",
+          "score": 0,
+          "percentage": 0
+        }
+      ],
+      "actual": [
+        {
+          "name": "鄭卓英",
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "percentage": 18
+        },
+        {
+          "name": "朴珍珠",
+          "percentage": 0
+        }
+      ],
+      "art": {
+        "src": "art/05-zheng-zhuoying.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 358,
+        "displayHeight": 511.5625,
+        "alt": "鄭卓英完整角色收藏卡"
+      },
+      "backtrack": false
+    },
+    {
+      "target": "鄭卓英",
+      "route": "female",
+      "questions": 9,
+      "answers": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        {
+          "name": "鄭卓英",
+          "score": 9,
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "score": 2,
+          "percentage": 18
+        },
+        {
+          "name": "朴珍珠",
+          "score": 0,
+          "percentage": 0
+        }
+      ],
+      "actual": [
+        {
+          "name": "鄭卓英",
+          "percentage": 82
+        },
+        {
+          "name": "崔昭賢",
+          "percentage": 18
+        },
+        {
+          "name": "朴珍珠",
+          "percentage": 0
+        }
+      ],
+      "art": {
+        "src": "art/05-zheng-zhuoying.webp",
+        "complete": true,
+        "naturalWidth": 1049,
+        "naturalHeight": 1499,
+        "objectFit": "contain",
+        "displayWidth": 288,
+        "displayHeight": 411.53125,
+        "alt": "鄭卓英完整角色收藏卡"
+      },
+      "backtrack": false
+    }
+  ],
+  "layouts": [
+    {
+      "name": "desktop-home",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyWidth": 1440,
+      "stage": "home",
+      "overflowing": []
+    },
+    {
+      "name": "desktop-quiz",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyWidth": 1440,
+      "stage": "quiz",
+      "overflowing": []
+    },
+    {
+      "name": "desktop-result",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyWidth": 1440,
+      "stage": "result",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-390-home",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyWidth": 390,
+      "stage": "home",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-390-route",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyWidth": 390,
+      "stage": "route",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-390-quiz",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyWidth": 390,
+      "stage": "quiz",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-390-result",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyWidth": 390,
+      "stage": "result",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-320-home",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyWidth": 320,
+      "stage": "home",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-320-route",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyWidth": 320,
+      "stage": "route",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-320-quiz",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyWidth": 320,
+      "stage": "quiz",
+      "overflowing": []
+    },
+    {
+      "name": "mobile-320-result",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyWidth": 320,
+      "stage": "result",
+      "overflowing": []
+    }
+  ],
+  "screenshots": [
+    "qa/screenshots/desktop-home.png",
+    "qa/screenshots/desktop-quiz.png",
+    "qa/screenshots/desktop-result.png",
+    "qa/screenshots/mobile-390-home.png",
+    "qa/screenshots/mobile-390-quiz.png",
+    "qa/screenshots/mobile-390-result.png",
+    "qa/screenshots/mobile-320-home.png",
+    "qa/screenshots/mobile-320-quiz.png",
+    "qa/screenshots/mobile-320-result.png"
+  ],
+  "requests": [
+    {
+      "page": "desktop",
+      "mode": "http-error",
+      "url": "https://script.google.com/macros/s/AKfycby-b4tMJ9QK1xy3mp0TzFu1pHnSdS2UWeeNX-IDv_MDmyBTFtfJ91nvnMYx12BVfnND/exec",
+      "method": "POST",
+      "contentType": "text/plain;charset=utf-8",
+      "body": "{\"playerName\":\"QA測試小夏\",\"playTime\":\"QA TEST 09/21 19:00\",\"gender\":\"男角路線\",\"char1\":\"劉憲永\",\"score1\":67,\"char2\":\"劉明朗\",\"score2\":17,\"char3\":\"鄭宰賀\",\"score3\":17,\"message\":\"QA TEST ONLY 已攔截，不會送出真實資料。\"}",
+      "mocked": true
+    },
+    {
+      "page": "desktop",
+      "mode": "logical-error",
+      "url": "https://script.google.com/macros/s/AKfycby-b4tMJ9QK1xy3mp0TzFu1pHnSdS2UWeeNX-IDv_MDmyBTFtfJ91nvnMYx12BVfnND/exec",
+      "method": "POST",
+      "contentType": "text/plain;charset=utf-8",
+      "body": "{\"playerName\":\"QA測試小夏\",\"playTime\":\"QA TEST 09/21 19:00\",\"gender\":\"男角路線\",\"char1\":\"劉憲永\",\"score1\":67,\"char2\":\"劉明朗\",\"score2\":17,\"char3\":\"鄭宰賀\",\"score3\":17,\"message\":\"QA TEST ONLY 已攔截，不會送出真實資料。\"}",
+      "mocked": true
+    },
+    {
+      "page": "desktop",
+      "mode": "success",
+      "url": "https://script.google.com/macros/s/AKfycby-b4tMJ9QK1xy3mp0TzFu1pHnSdS2UWeeNX-IDv_MDmyBTFtfJ91nvnMYx12BVfnND/exec",
+      "method": "POST",
+      "contentType": "text/plain;charset=utf-8",
+      "body": "{\"playerName\":\"QA測試小夏\",\"playTime\":\"QA TEST 09/21 19:00\",\"gender\":\"男角路線\",\"char1\":\"劉憲永\",\"score1\":67,\"char2\":\"劉明朗\",\"score2\":17,\"char3\":\"鄭宰賀\",\"score3\":17,\"message\":\"QA TEST ONLY 已攔截，不會送出真實資料。\"}",
+      "mocked": true
+    },
+    {
+      "page": "desktop",
+      "mode": "success",
+      "url": "https://script.google.com/macros/s/AKfycby-b4tMJ9QK1xy3mp0TzFu1pHnSdS2UWeeNX-IDv_MDmyBTFtfJ91nvnMYx12BVfnND/exec",
+      "method": "POST",
+      "contentType": "text/plain;charset=utf-8",
+      "body": "{\"playerName\":\"<svg onload=alert(1)>\",\"playTime\":\"未填寫\",\"gender\":\"女角路線\",\"char1\":\"朴珍珠\",\"score1\":82,\"char2\":\"崔昭賢\",\"score2\":18,\"char3\":\"鄭卓英\",\"score3\":0,\"message\":\"無\"}",
+      "mocked": true
+    }
+  ],
+  "jsErrors": [],
+  "localErrors": [],
+  "externalErrors": [],
+  "findings": [],
+  "finishedAt": "2026-09-21T06:16:32.089Z",
+  "pass": true
+}

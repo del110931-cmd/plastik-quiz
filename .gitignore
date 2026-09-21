@@ -1,0 +1,5 @@
+node_modules/
+qa/downloads/
+qa/screenshots/
+qa/*.png
+*.zip

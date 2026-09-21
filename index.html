@@ -1,14 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/plastik-quiz/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon-greenhouse.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>plastik-quiz</title>
-    <script type="module" crossorigin src="/plastik-quiz/assets/index-DYx1cY1r.js"></script>
-    <link rel="stylesheet" crossorigin href="/plastik-quiz/assets/index-BeHaQhpb.css">
+    <meta name="theme-color" content="#edf2f1" />
+    <meta name="description" content="走進塑料溫室，尋找與你共鳴的角色，收藏一張寫有你名字的專屬角色卡。BGLARP 劇本角色偏好測驗。" />
+    <title>塑料溫室｜你的專屬角色收藏卡 · BGLARP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preload" href="./art/greenhouse-hero.webp" as="image" />
+    <script type="module" src="./app.js?v=20260922-head3"></script>
   </head>
   <body>
-    <div id="root"></div>
+    <div class="site-atmosphere" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <a class="wordmark" href="https://www.bglarp.com/" target="_blank" rel="noopener noreferrer" aria-label="BGLARP 官方網站">BGLARP<span>STORIES THAT STAY</span></a>
+      <span class="header-edition">塑料溫室 <i></i> 角色心測</span>
+      <button class="sound-toggle" id="sound-toggle" aria-pressed="false" type="button"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="sound-label">音樂關</span></button>
+    </header>
+    <main id="main" tabindex="-1"><p class="loading-copy">正為你打開溫室……</p></main>
+    <footer class="site-footer"><span>PLASTIC GREENHOUSE</span><span>BGLARP · 角色偏好測驗</span></footer>
+    <audio id="soundtrack" src="./spring-snow.mp3" preload="none" loop></audio>
+    <dialog id="art-dialog" aria-labelledby="dialog-title"><div class="dialog-shell"><button class="dialog-close" type="button" aria-label="關閉預覽">×</button><div id="dialog-content"></div></div></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript><p class="noscript">請啟用 JavaScript，開始角色測驗。</p></noscript>
   </body>
 </html>
