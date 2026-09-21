@@ -1,28 +1,17 @@
 {
   "tool": "built-in image_gen.imagegen",
-  "generatedAt": "2026-09-21",
-  "revision": 2,
+  "generatedAt": "2026-09-22",
+  "revision": 3,
   "character": "劉憲永",
   "serial": "PG-002 / 006",
-  "requestedAspectRatio": "7:10",
-  "prompt": "Use case: identity-preserve.\nAsset type: final illustrated collectible card for 塑料溫室, portrait 7:10 ratio, approx 1050x1500.\nPrimary request: Redraw Liu Xianyong with a convincingly natural, attractive pose while retaining this exact character identity and the established collectible-card graphic design.\nInput image 1: current collectible card — reference for exact face identity, painterly style, typography, border, palette and series layout. Its awkward cuff-adjustment pose and bent neck MUST be replaced entirely.\nInput image 2: original character poster — additional identity reference only, preserve this same adult man's facial features, slicked-back black hair with a loose strand, narrow dark eyes, defined jaw, and quiet aloof expression. Do not copy the old promotional poster typography or sofa pose.\nNew composition: One single adult man, standing naturally in a rain-lit greenhouse corridor, shown from head to mid-thigh. His torso and pelvis are aligned and turned a subtle three-quarter angle toward the camera, shoulders relaxed and realistically proportioned, neck upright and head only subtly turned. His right hand is casually resting inside his trouser pocket with thumb outside, his other arm falls freely by his side, with relaxed separated fingers near his thigh. Both arms originate clearly from the shoulders with correct elbow and wrist anatomy; no crossed arms, no cuff adjustment, no lifted floating hand, no twisted neck or leaning torso. A calm, effortless fashion-portrait stance. Keep his head and hands entirely inside the card.\nAppearance: Same person as both references, same sleek black tailored suit, black softly lustrous satin shirt open at collar, black trousers; realistic elegant proportions and natural fabric drape, mature attractive but unchanged facial identity. Subtle attentive gaze just toward the viewer.\nStyle: match image 1's exquisite Korean character illustration with fine colored-pencil texture, delicate watercolor light, softly painted realistic features, controlled charcoal blacks, pearl whites and glacial blue-grey. Clearly illustrated, not a photograph or 3D. Beautiful diffuse side daylight through rain-streaked greenhouse glass, unobtrusive blurred greenery, subtle shadows.\nGraphic layout: faithfully preserve image 1's complete card system. Slim silver-blue geometric corner border with tiny diamond ornaments, ample clear negative space at upper-left for headline, vertical character name down left edge, full unobscured face on upper-right. Never put text across face.\nText EXACT, in Traditional Chinese:\ntop-left large elegant serif \"塑料溫室\"\nbelow title small letterspaced serif \"PLASTIC GREENHOUSE\"\nleft vertical name three clear characters \"劉憲永\"\nbottom-left \"BGLARP\"\nbottom-right \"PG-002 / 006\"\nSpell 憲 correctly. No extra copy, no Korean typography, no signatures or watermarks.\nPreserve the sophisticated calm card identity and proportions. Deliver one full flat card image only, edge-to-edge artwork, no mockup, no collage.",
-  "inputImages": [
-    {
-      "role": "previous collectible card identity and design reference",
-      "previousSha256": "1b0994b15fae5a6d6fd4dd55be64874d91260c6c062fa92fbecaee8df4f31ea8",
-      "removedAfterReplacement": true
-    },
-    {
-      "role": "original source poster identity reference",
-      "path": "../../plastic-greenhouse-portraits-20260920/references/02-劉憲永-使用者原圖.jpg"
-    }
-  ],
-  "originalToolOutputPath": "C:/Users/user/.codex/generated_images/01a0bcf0-4e0c-79b2-bd22-0696fb937921/exec-7fd9c8d2-9cb1-4ec8-b916-5fdefd8072fb.png",
+  "prompt": "Edit this exact existing collectible card with ONE targeted correction: straighten the man's HEAD AND NECK. The user says his head is tilted too far sideways.\nMake his head upright with nearly zero sideways roll: both eyes at almost the same horizontal level, the line from center of forehead through nose and chin nearly vertical, ears at comparable heights, chin centered naturally above the base of his neck. Redraw the neck anatomically aligned over his shoulders with no sideways bend. Keep a subtle natural three-quarter facial TURN (yaw) if needed, but NO head cocking toward either shoulder, no sideways tilt. He should look relaxed and poised, not rigid.\nPreserve the exact same recognizable adult male face, delicate narrow eyes and reserved expression, gaze direction toward the viewer, swept-back black hair with a loose front strand, facial proportions and age. This must remain the same 劉憲永. Repaint only the head/hair/neck and the minimal shoulder/collar connection necessary for the upright alignment; do not just rotate the whole image.\nKeep his body pose precisely: relaxed standing, one hand in trouser pocket and other arm naturally hanging. Preserve the black tailored suit, black satin shirt, all hands and torso, greenhouse rain window, lighting, pencil-watercolor illustration, pale blue-grey palette, borders and complete framing.\nKeep all existing text verbatim and unmoved: 塑料溫室 / PLASTIC GREENHOUSE / vertical 劉憲永 / BGLARP / PG-002 / 006.\nOne complete flat portrait card, original 7:10 aspect ratio, approximately 1050x1500. No extra images, people, objects or words. Final check: forehead-nose-chin vertical, no sideways bent neck. The change must be clearly visible compared with the strongly tilted original head.",
+  "inputImage": "C:/Users/user/AppData/Local/Temp/codex-clipboard-dd2e9d22-5b7d-4b9b-9b6c-059f6c488a53.png",
+  "originalToolOutputPath": "C:/Users/user/.codex/generated_images/01a0bcf0-4e0c-79b2-bd22-0696fb937921/exec-d5d54cd1-cd36-446d-a24c-e968ab084ff9.png",
   "savedFile": "../art/02-liu-xianyong.webp",
-  "qa": "One hand in pocket and the other arm naturally at side; recognizable face, swept-back hair and black suit/satin shirt preserved. All title, name, footer and serial visually checked.",
+  "qa": "Head upright, eyes approximately level and neck aligned naturally to shoulders. Identity, black suit, standing pose, typography and PG-002 / 006 visually verified.",
   "actualDimensions": {
     "width": 1051,
-    "height": 1497
+    "height": 1496
   },
   "sourceCollectionFile": "plastic-greenhouse-collector-cards-final-20260921/cards/02-liu-xianyong-front.png"
 }

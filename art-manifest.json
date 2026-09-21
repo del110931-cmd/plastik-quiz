@@ -45,13 +45,13 @@
       "id": "02-liu-xianyong",
       "kind": "collector-card",
       "sourcePath": "plastic-greenhouse-collector-cards-final-20260921/cards/02-liu-xianyong-front.png",
-      "sourceSha256": "c592ad79d69b793fe5ee026e0aa01e8a55e8015f80809ab05635f31cc674f31f",
-      "sourceBytes": 2423945,
+      "sourceSha256": "714e861a7714a2822cb8ee7b388496843019dfedd89e7f3c019077803cbd948e",
+      "sourceBytes": 2287272,
       "width": 1051,
-      "height": 1497,
+      "height": 1496,
       "webpPath": "art/02-liu-xianyong.webp",
-      "webpBytes": 303394,
-      "webpSha256": "e13e62509d6b187f4907fd466a8ac30ae2bbeab3073d7f446eefec5d32829b8b",
+      "webpBytes": 269066,
+      "webpSha256": "cb66bfb9fce9c08de3717f355979afbaf907daff778e1ebe15a5df1e9fe737a6",
       "conversion": {
         "format": "webp",
         "quality": 92,
@@ -59,8 +59,8 @@
         "crop": false,
         "resize": false
       },
-      "revision": 2,
-      "updatedAt": "2026-09-21",
+      "revision": 3,
+      "updatedAt": "2026-09-22",
       "promptPath": "prompts/02-liu-xianyong.json",
       "generationMethod": "built-in image_gen"
     },
@@ -155,5 +155,5 @@
     }
   ],
   "sourceCollection": "plastic-greenhouse-collector-cards-final-20260921",
-  "updateNote": "依使用者要求重畫劉憲永自然站姿，替換原卡；其他五張與共用卡背未變。"
+  "updateNote": "依使用者要求修正劉憲永歪頭為自然直立，替換原卡；其他五張與共用卡背未變。"
 }
